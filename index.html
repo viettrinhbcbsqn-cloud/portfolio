@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8fafc">
+  <meta name="description" content="Portfolio của Phạm Thị Việt Trinh, sinh viên Quản trị dự án Công nghệ thông tin tại VKU, định hướng Business Analysis và IT Project Management.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Viet Trinh — Business Analyst Portfolio">
+  <meta property="og:description" content="Dự án học tập về Business Analysis, IT Project Management và trực quan hóa dữ liệu.">
+  <title>Viet Trinh — Business Analyst Portfolio</title>
+  <link rel="icon" href="public/images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="portfolio-data.js" defer></script>
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Bỏ qua điều hướng</a>
+  <header class="site-header">
+    <div class="scroll-progress" aria-hidden="true"></div>
+    <div class="container header-inner">
+      <a class="wordmark" href="#home" aria-label="Viet Trinh, trang chủ">
+  <img src="public\images\logo.png""
+       alt="" width="68" height="62">
+</a>
+      <nav class="main-nav" aria-label="Điều hướng chính" id="site-navigation">
+        <a href="#home" aria-current="location">Home</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="button button-small header-contact" href="#contact">Let's Talk <span data-icon="up-right" aria-hidden="true"></span></a>
+      <button class="menu-toggle" type="button" aria-label="Mở menu" aria-controls="site-navigation" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero container" id="home" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow hero-eyebrow" data-profile="hello">Hello, I'm Viet Trinh</p>
+        <h1 id="hero-title"><span class="title-mask"><span>Business</span></span><span class="title-mask"><em>Analyst.</em></span></h1>
+        <p class="hero-specialization" data-profile="specialization">IT Project Management</p>
+        <p class="hero-tagline" data-profile="tagline">Bridging Business Needs and Technology Solutions.</p>
+        <p class="hero-description" data-profile="bio"></p>
+        <div class="hero-actions">
+          <a class="button button-primary magnetic" href="#projects">Explore My Work <span data-icon="arrow-right" aria-hidden="true"></span></a>
+          <span data-cv></span>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="Ảnh chân dung và thông tin thực tập">
+        <div class="art-shape" aria-hidden="true"></div>
+        <div class="art-orbit" aria-hidden="true"></div>
+        <div class="art-arc" aria-hidden="true"></div>
+        <figure class="portrait-frame" id="portrait"><span class="portrait-monogram" aria-hidden="true">VT.</span></figure>
+        <span class="art-star art-star-large" data-icon="sparkle" aria-hidden="true"></span>
+        <span class="art-star art-star-small" data-icon="sparkle" aria-hidden="true"></span>
+        <span class="art-dot" aria-hidden="true"></span>
+        <span class="portrait-label"><span class="availability-dot" aria-hidden="true"></span><span data-profile="internshipLabel">Open to Internship Opportunities</span></span>
+      </div>
+    </section>
+
+    <section class="highlights" aria-label="Định hướng và thế mạnh">
+      <ul class="container highlight-list">
+        <li><span data-icon="book" aria-hidden="true"></span> Academic Projects</li>
+        <li><span data-icon="workflow" aria-hidden="true"></span> Business Analysis</li>
+        <li><span data-icon="calendar" aria-hidden="true"></span> IT Project Management</li>
+        <li><span data-icon="sparkles" aria-hidden="true"></span> Continuous Learning</li>
+      </ul>
+    </section>
+
+    <section class="container services section-space" aria-labelledby="services-title">
+      <div class="center-heading reveal">
+        <h2 id="services-title">What I <em>Do.</em></h2>
+      </div>
+      <div class="service-grid" id="service-grid"></div>
+    </section>
+
+    <section class="about" id="about" aria-labelledby="about-title">
+      <div class="container about-inner">
+        <div class="reveal">
+          <h2 id="about-title">About <em>Me.</em></h2>
+          <p class="about-copy" data-profile="about"></p>
+          <ul class="strengths" id="strengths" aria-label="Năng lực nổi bật"></ul>
+        </div>
+        <a class="education reveal" id="education"
+   href="public/images/bảng điểm.png"
+   target="_blank" rel="noopener"
+   aria-label="Xem ảnh bảng điểm VKU trong tab mới"></a>
+      </div>
+    </section>
+
+    <section class="container projects section-space" id="projects" aria-labelledby="projects-title">
+      <div class="section-heading reveal">
+        <h2 id="projects-title">Selected <em>Work.</em></h2>
+        <p>Bốn dự án học tập về quản lý dự án, dữ liệu, thiết kế web và lập kế hoạch kinh doanh.</p>
+      </div>
+      <div class="project-grid" id="project-grid"></div>
+    </section>
+
+    <section class="skills" id="skills" aria-label="Công cụ và quy trình làm việc">
+      <div class="container skills-inner">
+        <div class="skills-tools reveal">
+          <h2>Tools I <em>Use.</em></h2>
+          <ul class="tool-grid" id="tool-grid"></ul>
+        </div>
+        <div class="skills-process reveal">
+          <h2>My Work <em>Process.</em></h2>
+          <ol class="process-list" id="process-list"></ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="container contact section-space" id="contact" aria-labelledby="contact-title">
+      <div class="contact-panel reveal">
+        <span class="contact-star" data-icon="sparkle" aria-hidden="true"></span>
+        <div>
+          <h2 id="contact-title">Let's Work <em>Together.</em></h2>
+          <p data-profile="internshipText">Open to Business Analyst, IT Project Management and PMO internship opportunities.</p>
+        </div>
+        <div class="contact-actions" id="contact-actions"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-main">
+      <div class="footer-brand">
+        <a class="wordmark" href="#home" aria-label="Viet Trinh, trang chủ">
+  <img src="public\images\logo.png"
+       alt="" width="68" height="62">
+</a>
+        <div><strong data-profile="shortName">Viet Trinh</strong><p>Business Analyst &amp; IT Project Management</p></div>
+      </div>
+      <nav class="footer-nav" aria-label="Liên kết cuối trang">
+        <a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+      </nav>
+      <div class="footer-social" id="footer-social"></div>
+    </div>
+    <div class="container footer-bottom">
+      <small>© <span id="year">2026</span> <span data-profile="shortName">Viet Trinh</span></small>
+      <a href="#home">Back to Top <span data-icon="arrow-up" aria-hidden="true"></span></a>
+    </div>
+  </footer>
+</body>
+</html>
